@@ -1,0 +1,30 @@
+[package]
+name = "playground-rs"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+anyhow = "1.0.99"
+arti-client = { version = "0.33", features = [
+    "compression",
+    "experimental-api",
+    "rustls",
+    "static",
+    "tokio",
+    "ephemeral-keystore",
+    "onion-service-client",
+    "onion-service-service",
+], default-features = false }
+safelog = { version = "0.4.8" }
+tokio = { version = "1.47.1", features = ["full"] }
+tor-cell = { version = "0.33" }
+tor-hscrypto = { version = "0.33", features = ["full"] }
+tor-hsservice = { version = "0.33" }
+tor-keymgr = { version = "0.33", features = ["ephemeral-keystore"] }
+tor-llcrypto = { version = "0.33", features = ["full"] }
+tor-proto = { version = "0.33" }
+tor-rtcompat = { version = "0.33", features = ["tokio", "rustls"] }
+rand = "0.9.2"
+futures = "0.3.31"
